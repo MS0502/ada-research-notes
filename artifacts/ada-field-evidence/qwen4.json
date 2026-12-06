@@ -1,0 +1,71 @@
+[
+  {
+    "experiment": "max-length",
+    "kv": "int8",
+    "case": "largest_cold",
+    "allocation_log": "strata generate: KV streaming: 16384 of 1048576 cells per QSA layer in VRAM, the K/V in 10.31 GiB of pinned RAM",
+    "timing_log": "strata serve: prompt 947832 tokens = 0 reused + 947832 read in 1810095 ms (523.6 tok/s), 128 generated in 3203 ms (40.0 tok/s), drafts accepted 55 of 73, 6 checkpoints"
+  },
+  {
+    "experiment": "kv-paired",
+    "kv": "int8",
+    "case": "cold_retrieval",
+    "allocation_log": "strata generate: KV streaming: 16384 of 1048576 cells per QSA layer in VRAM, the K/V in 10.31 GiB of pinned RAM",
+    "timing_log": "strata serve: prompt 477897 tokens = 0 reused + 477897 read in 760647 ms (628.3 tok/s), 7 generated in 168 ms (41.6 tok/s), drafts accepted 3 of 5, 6 checkpoints",
+    "needle": {
+      "character_depth": 0.9,
+      "expected": "623542",
+      "response": "623542"
+    }
+  },
+  {
+    "experiment": "kv-paired",
+    "kv": "int8",
+    "case": "cached_retrieval",
+    "allocation_log": "strata generate: KV streaming: 16384 of 1048576 cells per QSA layer in VRAM, the K/V in 10.31 GiB of pinned RAM",
+    "timing_log": "strata serve: prompt 477897 tokens = 20425 reused + 457472 read in 735976 ms (621.6 tok/s), 7 generated in 166 ms (42.2 tok/s), drafts accepted 3 of 4, 6 checkpoints",
+    "needle": {
+      "character_depth": 0.5,
+      "expected": "875434",
+      "response": "875434"
+    }
+  },
+  {
+    "experiment": "kv-paired",
+    "kv": "int8",
+    "case": "cached_long_decode",
+    "allocation_log": "strata generate: KV streaming: 16384 of 1048576 cells per QSA layer in VRAM, the K/V in 10.31 GiB of pinned RAM",
+    "timing_log": "strata serve: prompt 477890 tokens = 465690 reused + 12200 read in 23928 ms (509.9 tok/s), 241 generated in 5093 ms (47.3 tok/s), drafts accepted 91 of 118, 6 checkpoints"
+  },
+  {
+    "experiment": "kv-paired",
+    "kv": "q4_0",
+    "case": "cold_retrieval",
+    "allocation_log": "strata generate: KV streaming: 16384 of 1048576 cells per QSA layer in VRAM, the K/V in 5.63 GiB of pinned RAM",
+    "timing_log": "strata serve: prompt 477897 tokens = 0 reused + 477897 read in 652619 ms (732.3 tok/s), 7 generated in 212 ms (33.0 tok/s), drafts accepted 2 of 6, 6 checkpoints",
+    "needle": {
+      "character_depth": 0.9,
+      "expected": "623542",
+      "response": "623542"
+    }
+  },
+  {
+    "experiment": "kv-paired",
+    "kv": "q4_0",
+    "case": "cached_retrieval",
+    "allocation_log": "strata generate: KV streaming: 16384 of 1048576 cells per QSA layer in VRAM, the K/V in 5.63 GiB of pinned RAM",
+    "timing_log": "strata serve: prompt 477897 tokens = 20425 reused + 457472 read in 630198 ms (725.9 tok/s), 7 generated in 144 ms (48.5 tok/s), drafts accepted 3 of 4, 6 checkpoints",
+    "needle": {
+      "character_depth": 0.5,
+      "expected": "875434",
+      "response": "875434"
+    }
+  },
+  {
+    "experiment": "kv-paired",
+    "kv": "q4_0",
+    "case": "cached_long_decode",
+    "allocation_log": "strata generate: KV streaming: 16384 of 1048576 cells per QSA layer in VRAM, the K/V in 5.63 GiB of pinned RAM",
+    "timing_log": "strata serve: prompt 477890 tokens = 465690 reused + 12200 read in 20544 ms (593.8 tok/s), 311 generated in 6956 ms (44.7 tok/s), drafts accepted 120 of 159, 6 checkpoints"
+  }
+]

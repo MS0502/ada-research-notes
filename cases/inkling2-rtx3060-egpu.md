@@ -59,6 +59,8 @@ On the affected build, the host's expert-slot table showed resident experts in `
 
 A separate short generation check recorded answer text in **0/9 before and 7/9 after** the resync build. Two post-resync cases still had empty answer text. The verifier reported `finish_reason=length` for all nine post-resync cases in that run. The three first-token comparisons are the stronger correctness evidence here. They do not establish full-layer numerical parity or broad answer quality.
 
+[Saved token IDs, rankings, and short-generation flags](../artifacts/ada-field-evidence/README.md#inkling-a-silent-zero-moe-contribution)
+
 ## Reproduction notes
 
 Report the source commit and selected patch hunks, GPU link width and generation, backend, model artifact and KV format, settings for DSpark and vision, free VRAM before launch, and the number of repeats. For a controlled runtime comparison, use identical public requests and replay fixed assistant replies, so the same text, image and cache transitions reach every engine. The CSV preserves all seven rows for each of the four Inkling configurations in the comparison, including uncached token counts, completion lengths and sampled GPU memory.

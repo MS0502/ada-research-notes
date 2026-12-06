@@ -1,0 +1,72 @@
+{
+  "walkthrough_notes": {
+    "date": "2026-12-06",
+    "previous_m": 263.0,
+    "approximate_spawn_error_m": 86.5,
+    "corrected_m": 176.7,
+    "independent_m": 176.6,
+    "corrected_seconds": 44.6,
+    "stuck_events": 0,
+    "wall_hits": 0
+  },
+  "render_fps_samples": [
+    {
+      "location": "ridge start",
+      "frames_drawn": 1893,
+      "seconds": 4.001,
+      "fps": 473.13
+    },
+    {
+      "location": "mid cove",
+      "frames_drawn": 1879,
+      "seconds": 4.0,
+      "fps": 469.75
+    }
+  ],
+  "captures": [
+    {
+      "file": "stage7-early-black.png",
+      "size": [
+        1920,
+        1061
+      ],
+      "sha256": "e195956e316dc0529fff662bfc812a52bba3102786177fa585945d7695fdc583",
+      "rgb_channel_ranges": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "stage7-corrected-10.png",
+      "size": [
+        1152,
+        648
+      ],
+      "sha256": "313d55d1b505ddc536a59382b46608c16612516ab6c3a22090a926eaceb97588",
+      "rgb_channel_ranges": [
+        [
+          5,
+          255
+        ],
+        [
+          5,
+          255
+        ],
+        [
+          6,
+          255
+        ]
+      ]
+    }
+  ]
+}

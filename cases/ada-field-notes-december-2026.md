@@ -4,6 +4,8 @@
 
 Ada is my local AI agent for multi-step work across code, files, and desktop apps. This update follows the [Inkling-2-Mini eGPU report](inkling2-rtx3060-egpu.md). It covers two inference experiments, a small behavior eval, and what happened when I gave Ada a character brief and a Godot scene to build.
 
+[Companion evidence and offline checker](../artifacts/ada-field-evidence/README.md) for Qwen4, Ling, and both 3D stages.
+
 - [Qwen4 on a 12 GB RTX 3060](#1-qwen4-a-947832-token-prompt-on-an-rtx-3060)
 - [Inkling LoRA and false passes](#2-inkling-lora-when-the-score-missed-the-failure)
 - [Stage 6 character postmortem and model observations](#3-stage-6-the-character-i-stopped-trying-to-finish-in-vroid)

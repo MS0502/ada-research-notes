@@ -4,6 +4,8 @@
 
 **Reproduce the eval failure** — [When an agent eval gives a prompt echo full credit](artifacts/ada-eval-false-passes/README.md). Nine saved responses and an offline scoring replay.
 
+**Check the field measurements** — [Five companion evidence packs](artifacts/ada-field-evidence/README.md). Original timing excerpts, token-ranking records, a saved VRoid texture comparison, and Godot captures.
+
 RTX 3060 12GB가 달린 개인 PC에서 로컬 AI 에이전트 Ada에 파일·코드·3D 작업을 맡기고 있습니다. 이곳에는 작업이 막힌 화면, 원인을 좁힌 과정, 수정 후 확인한 결과를 남깁니다.
 
 ## 1. 기술 연구 데이터

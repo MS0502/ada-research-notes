@@ -1,0 +1,360 @@
+{
+  "reference": "Unsloth llama.cpp b12651",
+  "first_token_cases": [
+    {
+      "name": "ko_open",
+      "prompt_token_ids": [
+        200002,
+        200004,
+        34182,
+        279,
+        154554,
+        150628,
+        25,
+        220,
+        15,
+        13,
+        24,
+        200010,
+        200000,
+        200004,
+        117177,
+        11,
+        220,
+        132771,
+        220,
+        26529,
+        220,
+        27063,
+        27066,
+        220,
+        26996,
+        220,
+        28516,
+        27930,
+        220,
+        129001,
+        67844,
+        220,
+        84779,
+        27066,
+        220,
+        142194,
+        28522,
+        13,
+        200010
+      ],
+      "reference_top20_ids": [
+        200001,
+        200006,
+        9850,
+        200008,
+        125495,
+        141300,
+        139693,
+        150409,
+        140677,
+        139538,
+        136576,
+        135193,
+        8568,
+        29633,
+        28731,
+        15205,
+        21432,
+        123176,
+        126179,
+        139291
+      ],
+      "before": {
+        "build_tag": "cu133",
+        "fork_top6_ids": [
+          220,
+          13,
+          11,
+          68014,
+          27930,
+          198
+        ],
+        "top1_same": false,
+        "overlap20": 1,
+        "probability_of_reference_top1": 0.0064
+      },
+      "after": {
+        "build_tag": "slotfix",
+        "fork_top6_ids": [
+          200001,
+          200006,
+          9850,
+          125495,
+          200008,
+          139693
+        ],
+        "top1_same": true,
+        "overlap20": 19,
+        "probability_of_reference_top1": 1.0
+      }
+    },
+    {
+      "name": "en_open",
+      "prompt_token_ids": [
+        200002,
+        200004,
+        34182,
+        279,
+        154554,
+        150628,
+        25,
+        220,
+        15,
+        13,
+        24,
+        200010,
+        200000,
+        200004,
+        100887,
+        149881,
+        150103,
+        167608,
+        151661,
+        149876,
+        158808,
+        149884,
+        152778,
+        13,
+        200010
+      ],
+      "reference_top20_ids": [
+        200001,
+        9850,
+        2986,
+        200008,
+        81362,
+        68619,
+        9639,
+        24041,
+        107184,
+        139538,
+        90,
+        2848,
+        150409,
+        99874,
+        184261,
+        1680,
+        127288,
+        125495,
+        117762,
+        141300
+      ],
+      "before": {
+        "build_tag": "cu133",
+        "fork_top6_ids": [
+          200001,
+          200006,
+          22458,
+          40734,
+          1716,
+          102328
+        ],
+        "top1_same": true,
+        "overlap20": 1,
+        "probability_of_reference_top1": 1.0
+      },
+      "after": {
+        "build_tag": "slotfix",
+        "fork_top6_ids": [
+          200001,
+          9850,
+          200008,
+          2986,
+          81362,
+          68619
+        ],
+        "top1_same": true,
+        "overlap20": 19,
+        "probability_of_reference_top1": 1.0
+      }
+    },
+    {
+      "name": "en_mid",
+      "prompt_token_ids": [
+        200002,
+        200004,
+        34182,
+        279,
+        154554,
+        150628,
+        25,
+        220,
+        15,
+        13,
+        24,
+        200010,
+        200000,
+        200004,
+        100887,
+        149881,
+        150103,
+        167608,
+        151661,
+        149876,
+        158808,
+        149884,
+        152778,
+        13,
+        200010,
+        200001,
+        200008,
+        371,
+        150409,
+        159306
+      ],
+      "reference_top20_ids": [
+        149878,
+        149916,
+        150103,
+        152703,
+        149991,
+        161043,
+        149876,
+        149881,
+        196980,
+        25,
+        150011,
+        220,
+        152198,
+        151661,
+        149882,
+        198993,
+        150130,
+        150084,
+        166915,
+        280
+      ],
+      "before": {
+        "build_tag": "cu133",
+        "fork_top6_ids": [
+          149882,
+          149878,
+          149916,
+          149876,
+          220,
+          150103
+        ],
+        "top1_same": false,
+        "overlap20": 10,
+        "probability_of_reference_top1": 0.0276
+      },
+      "after": {
+        "build_tag": "slotfix",
+        "fork_top6_ids": [
+          149878,
+          149916,
+          150103,
+          152703,
+          149991,
+          161043
+        ],
+        "top1_same": true,
+        "overlap20": 20,
+        "probability_of_reference_top1": 0.5743
+      }
+    }
+  ],
+  "short_answer_runs": {
+    "before": [
+      {
+        "case_index": 1,
+        "answer_chars": 0,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 2,
+        "answer_chars": 0,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 3,
+        "answer_chars": 0,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 4,
+        "answer_chars": 0,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 5,
+        "answer_chars": 0,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 6,
+        "answer_chars": 0,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 7,
+        "answer_chars": 0,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 8,
+        "answer_chars": 0,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 9,
+        "answer_chars": 0,
+        "finish_reason": "length"
+      }
+    ],
+    "after": [
+      {
+        "case_index": 1,
+        "answer_chars": 300,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 2,
+        "answer_chars": 251,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 3,
+        "answer_chars": 300,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 4,
+        "answer_chars": 300,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 5,
+        "answer_chars": 246,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 6,
+        "answer_chars": 0,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 7,
+        "answer_chars": 299,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 8,
+        "answer_chars": 224,
+        "finish_reason": "length"
+      },
+      {
+        "case_index": 9,
+        "answer_chars": 0,
+        "finish_reason": "length"
+      }
+    ]
+  }
+}

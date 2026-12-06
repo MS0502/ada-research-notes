@@ -1,0 +1,7 @@
+[
+  "ling prompt-split: req=1 n=172395 reused=0 prompt_ms=545010.3 select=0.0 restore=8.6 restore_mib=0 vision_cuts=0.0 prefill=544521.5 snap_inner=475.2 snap_inner_n=12 snap_inner_mib=790 rest=4.9 snap_final=42.2 snap_final_mib=2 dedup=1",
+  "ling prompt-split: req=2 n=172980 reused=172303 prompt_ms=7720.4 select=1.0 restore=265.8 restore_mib=773 vision_cuts=0.0 prefill=7448.6 snap_inner=4.6 snap_inner_n=1 snap_inner_mib=4 rest=0.3 snap_final=48.6 snap_final_mib=4 dedup=1",
+  "ling prompt-split: req=3 n=175784 reused=173990 prompt_ms=12575.3 select=0.1 restore=0.0 restore_mib=0 vision_cuts=0.0 prefill=12560.8 snap_inner=13.9 snap_inner_n=1 snap_inner_mib=15 rest=0.6 snap_final=49.8 snap_final_mib=17 dedup=1",
+  "ling prompt-split: req=4 n=181496 reused=175784 prompt_ms=33332.9 select=3.6 restore=243.3 restore_mib=789 vision_cuts=0.0 prefill=33051.7 snap_inner=33.4 snap_inner_n=2 snap_inner_mib=40 rest=0.9 snap_final=58.5 snap_final_mib=6 dedup=1",
+  "ling prompt-split: req=5 n=182439 reused=181685 prompt_ms=7156.0 select=0.1 restore=0.0 restore_mib=0 vision_cuts=0.0 prefill=7136.8 snap_inner=18.7 snap_inner_n=1 snap_inner_mib=8 rest=0.4 snap_final=55.8 snap_final_mib=10 dedup=1"
+]

@@ -1,0 +1,340 @@
+{
+  "template": "N00_007_03_Tops",
+  "alpha_threshold_exclusive": 128,
+  "coat_materials": [
+    {
+      "checkpoint": "before",
+      "materials": [
+        {
+          "index": 51,
+          "base_color": "#FF0000",
+          "shade_color": "#2B3B45",
+          "layers_bottom_first": [
+            "Jacket_body",
+            "Layer",
+            "Layer"
+          ]
+        },
+        {
+          "index": 55,
+          "base_color": "#FFFFFF",
+          "shade_color": "#C6C6C6",
+          "layers_bottom_first": [
+            "Jacket_lining",
+            "Jakcet_sleeve"
+          ]
+        },
+        {
+          "index": 56,
+          "base_color": "#FFFFFF",
+          "shade_color": "#C6C6C6",
+          "layers_bottom_first": [
+            "Jakcet_shoulder"
+          ]
+        }
+      ]
+    },
+    {
+      "checkpoint": "after",
+      "materials": [
+        {
+          "index": 51,
+          "base_color": "#FF0000",
+          "shade_color": "#2B3B45",
+          "layers_bottom_first": [
+            "Jacket_body",
+            "Layer",
+            "Layer"
+          ]
+        },
+        {
+          "index": 55,
+          "base_color": "#FFFFFF",
+          "shade_color": "#C6C6C6",
+          "layers_bottom_first": [
+            "Jacket_lining",
+            "Jakcet_sleeve"
+          ]
+        },
+        {
+          "index": 56,
+          "base_color": "#FFFFFF",
+          "shade_color": "#C6C6C6",
+          "layers_bottom_first": [
+            "Jakcet_shoulder"
+          ]
+        }
+      ]
+    }
+  ],
+  "sleeve_snapshots": [
+    {
+      "checkpoint": "before",
+      "size": [
+        2048,
+        2048
+      ],
+      "selected_pixels": 657774,
+      "coverage_percent": 15.7,
+      "texture_sha256": "349a9e81de3d01541d821031a8210159fb88d027cff49edbfb02b4e1719acd7c",
+      "rgb_histogram": [
+        [
+          24,
+          3372
+        ],
+        [
+          25,
+          11436
+        ],
+        [
+          26,
+          12
+        ],
+        [
+          27,
+          8406
+        ],
+        [
+          28,
+          214248
+        ],
+        [
+          29,
+          14484
+        ],
+        [
+          30,
+          29922
+        ],
+        [
+          31,
+          103680
+        ],
+        [
+          32,
+          41628
+        ],
+        [
+          33,
+          28956
+        ],
+        [
+          34,
+          28884
+        ],
+        [
+          35,
+          33834
+        ],
+        [
+          36,
+          35814
+        ],
+        [
+          37,
+          84888
+        ],
+        [
+          38,
+          310254
+        ],
+        [
+          39,
+          96774
+        ],
+        [
+          40,
+          139944
+        ],
+        [
+          41,
+          47364
+        ],
+        [
+          42,
+          58968
+        ],
+        [
+          43,
+          64794
+        ],
+        [
+          44,
+          70554
+        ],
+        [
+          45,
+          122028
+        ],
+        [
+          46,
+          45618
+        ],
+        [
+          47,
+          52116
+        ],
+        [
+          48,
+          69486
+        ],
+        [
+          49,
+          70656
+        ],
+        [
+          50,
+          39168
+        ],
+        [
+          51,
+          43320
+        ],
+        [
+          52,
+          71658
+        ],
+        [
+          53,
+          24678
+        ],
+        [
+          54,
+          636
+        ],
+        [
+          55,
+          690
+        ],
+        [
+          56,
+          408
+        ],
+        [
+          57,
+          354
+        ],
+        [
+          58,
+          156
+        ],
+        [
+          59,
+          132
+        ],
+        [
+          60,
+          252
+        ],
+        [
+          61,
+          3750
+        ]
+      ]
+    },
+    {
+      "checkpoint": "after",
+      "size": [
+        2048,
+        2048
+      ],
+      "selected_pixels": 657774,
+      "coverage_percent": 15.7,
+      "texture_sha256": "a06004a7c8f8a38994a64750edb513270706d1deb2d179b18b45882ea6fd108f",
+      "rgb_histogram": [
+        [
+          139,
+          3372
+        ],
+        [
+          145,
+          11436
+        ],
+        [
+          151,
+          12
+        ],
+        [
+          157,
+          8406
+        ],
+        [
+          163,
+          214248
+        ],
+        [
+          168,
+          14484
+        ],
+        [
+          174,
+          29922
+        ],
+        [
+          180,
+          103680
+        ],
+        [
+          186,
+          41628
+        ],
+        [
+          192,
+          28956
+        ],
+        [
+          198,
+          28884
+        ],
+        [
+          203,
+          33834
+        ],
+        [
+          209,
+          35814
+        ],
+        [
+          215,
+          84888
+        ],
+        [
+          221,
+          310254
+        ],
+        [
+          227,
+          96774
+        ],
+        [
+          233,
+          139944
+        ],
+        [
+          238,
+          47364
+        ],
+        [
+          244,
+          58968
+        ],
+        [
+          250,
+          64794
+        ],
+        [
+          255,
+          615660
+        ]
+      ]
+    }
+  ],
+  "layer_changes": [
+    {
+      "material_index": 55,
+      "changed_image_layers": [
+        "Jakcet_sleeve"
+      ]
+    }
+  ]
+}

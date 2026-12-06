@@ -45,7 +45,7 @@ The most instructive result was **0.75 plus the English reasoning instruction**.
 
 V3 later completed a 582-example SFT run. The held-out training loss fell from 1.326837 at 0.5 epoch to 1.247323 at 1.5 epochs. This note reports the behavior results for v2. The v3 training loss is a separate measurement.
 
-[Machine-readable eval totals](../data/ada-december-2026/lora-v2.csv)
+[Machine-readable eval totals](../data/ada-december-2026/lora-v2.csv) · [Offline false-pass reproducer and original outputs](../artifacts/ada-eval-false-passes/README.md)
 
 ## 3. Stage 6: the character I stopped trying to finish in VRoid
 

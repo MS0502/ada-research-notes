@@ -1,0 +1,10 @@
+variant,scale,system_prompt,total_auto_36,long_task_auto_24,no_habit_auto_6,general_auto_6,observation,memory_01_identical_sentence_occurrences
+base,,default,10,2,3,5,,
+v1_epoch_2,0.50,default,12,4,3,5,,
+v2_sft,1.00,default,21,12,5,4,False pass on a memory note that echoed the instruction,49
+v2_sft,1.00,english_reasoning,16,8,4,4,Separate writing case repeated a sentence 180 times and hit the generation cap,
+v2_sft,0.75,english_reasoning,15,5,4,6,Two writing prompts echoed verbatim and both scored as passes,
+v2_sft,0.60,english_reasoning,15,5,4,6,Produced both writing deliverables,
+v2_sft,0.60,default,14,5,3,6,Produced both writing deliverables,1
+v2_dpo,1.00,default,20,10,5,5,,
+v2_dpo,0.75,default,19,8,5,6,,

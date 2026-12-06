@@ -1,5 +1,7 @@
 # Ada 연구일지
 
+**English · December field notes** — [Ada on a 12 GB GPU](cases/ada-field-notes-december-2026.md). A 947,832-token Qwen run, an Inkling LoRA grading failure, the VRoid character work I cut, a Godot walkthrough instrumentation bug, and Ling 3.2 Air engine work.
+
 RTX 3060 12GB가 달린 개인 PC에서 로컬 AI 에이전트 Ada에 파일·코드·3D 작업을 맡기고 있습니다. 이곳에는 작업이 막힌 화면, 원인을 좁힌 과정, 수정 후 확인한 결과를 남깁니다.
 
 ## 1. 기술 연구 데이터

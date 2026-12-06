@@ -1,0 +1,6 @@
+request,prompt_tokens,reused_tokens,read_tokens,prompt_phase_ms,restore_ms,prefill_ms,restore_dedup
+1,172395,0,172395,545010.3,8.6,544521.5,true
+2,172980,172303,677,7720.4,265.8,7448.6,true
+3,175784,173990,1794,12575.3,0.0,12560.8,true
+4,181496,175784,5712,33332.9,243.3,33051.7,true
+5,182439,181685,754,7156.0,0.0,7136.8,true

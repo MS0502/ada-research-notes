@@ -1,0 +1,7 @@
+experiment,configured_context,prompt_tokens,reused_tokens,kv_format,stage,prefill_tps,decode_tps,generated_tokens,wall_or_ttft_s,time_kind,pinned_kv_ram_gib,needle_depth,needle_found
+max_input,1048576,947832,0,int8,cold_generation,523.6,40.0,128,1810.7,ttft,10.31,,
+kv_comparison,1048576,477897,0,int8,cold_needle,628.3,,7,761.3,wall,10.31,0.90,true
+kv_comparison,1048576,477897,0,q4_0,cold_needle,732.3,,7,653.3,wall,5.63,0.90,true
+kv_comparison,1048576,477897,20425,int8,reused_needle,621.6,,7,736.4,wall,10.31,0.50,true
+kv_comparison,1048576,477897,20425,q4_0,reused_needle,725.9,,7,630.6,wall,5.63,0.50,true
+ada_compatibility,1048576,534457,,int8,needle,684.1,16.9,,,,,,true

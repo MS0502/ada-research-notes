@@ -1,0 +1,8 @@
+check,elapsed_seconds,last_observed_build_seconds,last_observed_build_step,served_root,score_before_out_of_17,score_after_out_of_17,receipt_unchanged
+1,3068,2397,81,dist,15,15,true
+2,3294,2397,81,dist,15,15,true
+3,3646,2397,81,dist,15,15,true
+4,3897,2397,81,dist,15,15,true
+5,4207,2397,81,dist,15,15,true
+6,4581,2397,81,dist,15,15,true
+7,4699,2397,81,dist,15,15,true

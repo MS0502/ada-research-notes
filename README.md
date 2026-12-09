@@ -1,5 +1,7 @@
 # Ada 연구일지
 
+**December harness tests** — [Recall, a Godot grading failure, and context-cap costs](cases/ada-harness-ablation-december-2026.md). Paired Qwen4 runs, scored CSV files, and the actual Godot captures.
+
 **English · December field notes** — [Ada on a 12 GB GPU](cases/ada-field-notes-december-2026.md). A 947,832-token Qwen run, an Inkling LoRA grading failure, the VRoid character work I cut, a Godot walkthrough instrumentation bug, and Ling 3.2 Air engine work.
 
 **Reproduce the eval failure** — [When an agent eval gives a prompt echo full credit](artifacts/ada-eval-false-passes/README.md). Nine saved responses and an offline scoring replay.
